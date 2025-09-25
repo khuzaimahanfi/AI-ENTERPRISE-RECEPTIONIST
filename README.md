@@ -1,197 +1,71 @@
-# AI Receptionist
+# 🤖 AI Receptionist - Enterprise Website
 
-A modern AI-powered receptionist application built with React and Node.js. This application provides an intelligent chat interface for handling customer inquiries, appointments, and general assistance.
+A professional, enterprise-grade website for AI Receptionist services built with React, Vite, and Tailwind CSS.
 
-## 🚀 Features
+## 🌟 Features
 
-- **Interactive Chat Interface**: Real-time chat widget with modern UI
-- **AI-Powered Responses**: Intelligent response generation for common queries
-- **Multi-Agent Support**: Different specialized agents for various needs
-- **Conversation History**: Track and manage conversation records
-- **Responsive Design**: Works seamlessly on desktop and mobile devices
-- **REST API**: Comprehensive backend API for chat and query management
+- **Enterprise-ready design** matching industry standards
+- **Interactive live demos** with real conversation examples
+- **Industry-specific case studies** and testimonials  
+- **Comprehensive integrations** showcase (200+ platforms)
+- **Professional animations** and smooth transitions
+- **Fully responsive** mobile-first design
+- **Dark mode support** throughout the site
+- **SEO optimized** structure and meta tags
 
-## 🏗️ Architecture
+## 🚀 Live Demo
 
-```
-ai-receptionist/
-├─ frontend/          # React + Vite frontend application
-├─ backend/           # Node.js + Express API server
-├─ docker-compose.yml # Container orchestration
-└─ README.md          # This file
-```
+Visit the live website: [AI Receptionist Website](https://your-site-url.netlify.app)
 
 ## 🛠️ Tech Stack
 
-### Frontend
-- **React 18** - Modern React with hooks
+- **React 18** - Modern UI library
 - **Vite** - Fast build tool and dev server
 - **Tailwind CSS** - Utility-first CSS framework
-- **Lucide React** - Beautiful icons
-- **Axios** - HTTP client for API calls
+- **React Router** - Client-side routing
+- **Material Symbols** - Professional iconography
+- **Inter Font** - Modern typography
 
-### Backend
-- **Node.js** - JavaScript runtime
-- **Express** - Web framework
-- **MongoDB** - NoSQL database
-- **Mongoose** - MongoDB object modeling
+## 📱 Pages Included
 
-## 📦 Installation
+- **Homepage** - Hero, features, testimonials, FAQ
+- **Pricing** - Flexible pricing plans for all business sizes
+- **Use Cases** - Industry-specific applications
+- **Free Trial** - Interactive chat demo and signup
+- **Contact** - Professional contact form
 
-### Prerequisites
-- Node.js (v18 or higher)
-- npm or yarn
-- MongoDB (optional, for local development)
+## 🎨 Design Elements
 
-### Quick Start with Docker
+- **Interactive Live Demo** - Real conversation examples
+- **Social Proof** - Trusted company logos and metrics
+- **Case Studies** - Customer success stories with ROI data
+- **Integrations** - 200+ platform connections
+- **Professional Testimonials** - Industry-filtered reviews
+- **Comprehensive FAQ** - Categorized support questions
 
-1. Clone the repository:
-```bash
-git clone <repository-url>
-cd ai-receptionist
-```
+## 🚀 Quick Start
 
-2. Start all services:
-```bash
-docker-compose up -d
-```
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Run development server: `npm run dev`
+4. Build for production: `npm run build`
 
-3. Open your browser:
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:5000
+## 📦 Deployment
 
-### Local Development Setup
+This project is configured for easy deployment on:
 
-#### Backend Setup
-```bash
-cd backend
-npm install
-npm run dev
-```
+- **Netlify** - Includes redirects and build configuration
+- **Vercel** - Zero-config deployment
+- **GitHub Pages** - Static site hosting
 
-#### Frontend Setup
-```bash
-cd frontend
-npm install
-npm run dev
-```
+## 📄 License
 
-## 🔧 Configuration
-
-### Environment Variables
-
-Create a `.env` file in the backend directory:
-
-```env
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/ai-receptionist
-NODE_ENV=development
-```
-
-Create a `.env` file in the frontend directory:
-
-```env
-VITE_API_URL=http://localhost:5000/api
-```
-
-## 📚 API Documentation
-
-### Endpoints
-
-#### Health Check
-```
-GET /api/health
-```
-
-#### Chat
-```
-POST /api/chat
-Body: { "message": "Hello", "userId": "user123" }
-```
-
-#### Queries
-```
-POST /api/query
-Body: { "query": "What are your hours?", "userId": "user123" }
-
-GET /api/queries
-```
-
-#### Conversations
-```
-GET /api/conversations
-```
-
-## 🎯 Usage
-
-1. **Start a Conversation**: Click the chat widget in the bottom-right corner
-2. **Ask Questions**: Type your questions about hours, appointments, services, etc.
-3. **Get Instant Responses**: The AI will provide relevant information
-4. **Multiple Agents**: Choose different agents for specialized help
-
-## 🧪 Testing
-
-### Frontend Testing
-```bash
-cd frontend
-npm run test
-```
-
-### Backend Testing
-```bash
-cd backend  
-npm run test
-```
-
-## 🚀 Deployment
-
-### Production Build
-
-#### Frontend
-```bash
-cd frontend
-npm run build
-```
-
-#### Backend
-```bash
-cd backend
-npm start
-```
-
-### Docker Production
-```bash
-docker-compose -f docker-compose.prod.yml up -d
-```
+This project is licensed under the MIT License.
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/new-feature`
-3. Commit your changes: `git commit -am 'Add new feature'`
-4. Push to the branch: `git push origin feature/new-feature`
-5. Submit a pull request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🔮 Future Enhancements
-
-- [ ] Integration with OpenAI/GPT for advanced responses
-- [ ] Voice chat functionality
-- [ ] Multi-language support
-- [ ] Advanced analytics dashboard
-- [ ] Appointment booking integration
-- [ ] File upload support
-- [ ] Real-time notifications
-
-## 📞 Support
-
-For support and questions:
-- Email: support@ai-receptionist.com
-- Issues: [GitHub Issues](https://github.com/your-repo/ai-receptionist/issues)
+Contributions, issues, and feature requests are welcome!
 
 ---
 
-Built with ❤️ using React and Node.js
+Built with ❤️ for enterprise AI communication solutions.
